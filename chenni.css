@@ -1,0 +1,35 @@
+h1{
+    color: aliceblue;
+    text-align: center;
+    font-size: 50px;
+}
+img{
+    border-radius: 50px;
+    width: 300px;
+}
+.img1{
+    width: 160px;
+    padding: 30px;
+    display: block;
+    float: left;
+   
+}
+.img2{
+    width: 300px;
+    padding: 30px;
+    display: block;
+    float: right;
+}
+.img3{
+      width: 300px;
+    padding: 30px;
+    display: block;
+    margin: auto;
+
+}
+div{
+    padding: 50px;
+}
+body{
+    background-color: aqua;
+}
